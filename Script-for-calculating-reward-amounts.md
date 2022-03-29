@@ -119,3 +119,12 @@ async function calculate_tcap_reward_amount(apy) {
     return (rate * rewardsDuration) / 1e18;
 }
 ```
+
+Copy paste the script above and paste it in hardhat console:
+`npx hardhat console --network mainnet`
+
+```js
+SINGLE_SIDE_STAKING_CTX_amount = await calculate_sss_amount(42)
+TCAP_LP_CTX_amount = await calculate_tcap_reward_amount(17)
+CTX_LP_CTX_amount = await calculate_tcap_reward_amount(36)
+```
