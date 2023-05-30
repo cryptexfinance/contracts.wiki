@@ -66,6 +66,8 @@
 
 `Contract Address`: `0x86Caf982e3fd63E25fAe4DFe8Dd37dBB6fC50973`
 
+abi [link](https://github.com/cryptexfinance/v2-contracts/blob/rebate-program/deployments/arbitrumGoerli/RebateHandler.json)
+
 ```
 cashback_contract.functions.claimReward(
   proof,
