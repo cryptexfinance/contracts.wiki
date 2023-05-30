@@ -62,7 +62,7 @@
     ```
 
 ### Claiming rewards:
-`Network`: `Goerli`
+`Network`: `Arbitrum Goerli`
 
 `Contract Address`: `0x86Caf982e3fd63E25fAe4DFe8Dd37dBB6fC50973`
 
