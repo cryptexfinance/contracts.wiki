@@ -64,7 +64,7 @@
 ### Claiming rewards:
 `Network`: `Arbitrum Goerli`
 
-`Contract Address`: `0x86Caf982e3fd63E25fAe4DFe8Dd37dBB6fC50973`
+`Contract Address`: `0xD4Ff33F926D84645a5Fc5B1dcbF59f3Cea77b39A`
 
 abi [link](https://github.com/cryptexfinance/v2-contracts/blob/rebate-program/deployments/arbitrumGoerli/RebateHandler.json)
 
@@ -74,3 +74,10 @@ cashback_contract.functions.claimReward(
   amount
 )
 ```
+
+### check if address has claimed rewards
+```
+cashback_contract.functions.addressExists("0xEA8b3DF14B0bad2F6DD0Ed847DCc54Fc100e40C3")
+
+```
+Returns true if address has already claimed else false.
