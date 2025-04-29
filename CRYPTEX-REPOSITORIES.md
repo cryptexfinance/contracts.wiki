@@ -54,7 +54,7 @@
  - Once the proposals are calculated, the steps for creating the proposal are the same as the ones stated before.
   
   **Note for creating cross-chain proposals using CCIP**
-  - These contracts aren't deployed yet.
+  - These contracts aren't deployed yet. However, use these [deployment scripts](https://github.com/cryptexfinance/contracts/pull/177) as inspiration to deploy the contracts. 
   - Here's a [test](https://github.com/cryptexfinance/contracts/blob/3e2266c02177b77694ea33f7267a8ebeeeb9282e/test/ccip/GovernanceCCIPIntegrationTest.t.sol#L244-L305) that shows how the contracts are meant to be used.
 
 
